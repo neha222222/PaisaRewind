@@ -1,0 +1,1 @@
+{ "askPinAbove": 500000, "gateways": ["axis", "icici", "sbi"], "maxTries": 3 }
